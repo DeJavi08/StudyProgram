@@ -1,0 +1,1 @@
+2. **Program tetap berjalan normal dan tidak terjadi kesalahan (*error*)**. Nilai yang dikembalikan oleh fungsi tersebut akan diabaikan atau dibuang dari memori karena tidak ditampung ke dalam variabel apa pun.
