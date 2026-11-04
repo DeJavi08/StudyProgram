@@ -14,6 +14,7 @@ int main(){
         scanf("%d", &angka[i]);
     }
 
+    printf("\nTampilan isi Array:\n");
     for(int i = 0; i < n; i++) {
         printf("Nilai pada indeks ke-%d adalah: %d\n", i, angka[i]);
     }
